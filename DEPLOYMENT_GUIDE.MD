@@ -385,7 +385,7 @@ To access your app from outside your local network:
 
 ```bash
 RPI_IP="10.1.0.134"        # Change to your RPi's IP
-RPI_USER="pi"              # Default RPi OS user
+RPI_USER="nuovyciam"              # Default RPi OS user
 DEPLOY_DIR="/opt/node-app" # Application installation directory
 APP_NAME="node-starter"    # Systemd service name
 ```
@@ -457,3 +457,4 @@ ssh -i ~/.ssh/rpi_key pi@10.1.0.134
 sudo ufw allow 8080/tcp
 sudo ufw status
 ```
+
